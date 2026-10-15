@@ -441,7 +441,7 @@ tibble(col1, col2) %>% kable(col.names = c("",""))
 | 2025- | Chair, UCR Psychology Graduate First-Year Community Building Mentorship Program|
 | 2024-2025 | Member, UCR Psychology Executive Committee |
 | 2023-2025 | Member, UCR Senate Committee on Information Technology |
-| 2023- | Member, UCR Institutional Review Board |
+| 2023-2026| Member, UCR Institutional Review Board |
 | 2023-2025 | Chair, UCR Psychology Developmental Area |
 | 2023-2025 | Faculty mentor, UCR Graduate Student Mentorship Program |
 | 2023 | Member, Faculty Search Committee (Dept. of Psychology) | 
