@@ -43,6 +43,8 @@ website:
           - text: "All PADLAB Members"
             file: People.qmd
       - Contact.qmd
+      - text: "Join"
+        file: join.qmd
       - text: "Participate"
         href: https://redcap.ucr.edu/surveys/?s=RPFCEENWTJNRKR34&source_tracking=padlab
     right:
