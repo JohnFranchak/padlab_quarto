@@ -44,7 +44,7 @@ website:
             file: People.qmd
       - Contact.qmd
       - text: "Join"
-        file: join.qmd
+        file: Join.qmd
       - text: "Participate"
         href: https://redcap.ucr.edu/surveys/?s=RPFCEENWTJNRKR34&source_tracking=padlab
     right:

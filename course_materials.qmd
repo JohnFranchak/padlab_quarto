@@ -1,5 +1,5 @@
 ---
-title: "Course Materials"
+title: "Data Science Course Materials"
 ---
 
 Prof. Franchak has taught three iterations of a graduate [course](https://2026-psyc-259.github.io/course_site/), *Principles of Data Science*, which aims to help students improve their data processing and analysis pipelines. Here's the course description:
